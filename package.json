@@ -1,0 +1,13 @@
+{
+  "name": "dol",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter @dol/web --filter @dol/mobile dev",
+    "dev:web": "pnpm --filter @dol/web dev",
+    "dev:mobile": "pnpm --filter @dol/mobile dev",
+    "build": "pnpm --filter @dol/web build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules
+.pnpm-store
+
+.next
+dist
+build
+.expo
+.expo-shared
+web-build
+
+.DS_Store
+*.log
+
+coverage
