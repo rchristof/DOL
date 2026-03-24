@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "userId": "user_79f74cd7-c3ae-4de6-820c-d239c76c5e31",
+      "vaultId": "vault_c949aed0-420c-4ce3-a8bb-9307376c9e4d",
+      "displayName": "DOL user",
+      "passphraseVerifier": "ZEhKj7q5G0EQtFJKM74UyZY2pQFsMLtMLiH82c1CRis",
+      "recoveryVerifier": "njqZHChzIo0fmdVWdJk2hWgjd3sDRRAaVsf_5wNwVxg",
+      "createdAt": "2026-03-24T18:09:41.256Z"
+    },
+    {
+      "userId": "user_428f5e6a-60d5-4ea1-b464-013f4a066cb9",
+      "vaultId": "vault_9bea2f85-2307-4300-a237-c6b804970f1d",
+      "displayName": "DOL user",
+      "passphraseVerifier": "BWVVcgqYZhfkV-iEtVIuQYap5I4eswO8IUEmN8J_qDw",
+      "recoveryVerifier": "kXrF09-q0sbDzLily27chQguX4wPcCWkqmL79oghhUQ",
+      "createdAt": "2026-03-24T18:10:04.463Z"
+    }
+  ],
+  "devices": [
+    {
+      "vaultId": "vault_c949aed0-420c-4ce3-a8bb-9307376c9e4d",
+      "deviceId": "device_f249ad65-7f9f-4683-94d4-e69021a499c2",
+      "deviceName": "This browser",
+      "tokenHash": "0SpbAU_xoNIgzAHn5KM-I-7Gco4B06Uh2isd3JF9Xuw",
+      "createdAt": "2026-03-24T18:09:41.256Z",
+      "lastSeenAt": "2026-03-24T18:09:41.256Z"
+    },
+    {
+      "vaultId": "vault_9bea2f85-2307-4300-a237-c6b804970f1d",
+      "deviceId": "device_51e002f5-f4cd-4d2c-a045-636dd9cdad00",
+      "deviceName": "This browser",
+      "tokenHash": "ytfJEXgduMYbXcZT_d3vCKwwXKGHXKBn82jA2jR529U",
+      "createdAt": "2026-03-24T18:10:04.463Z",
+      "lastSeenAt": "2026-03-24T18:12:56.375Z"
+    },
+    {
+      "vaultId": "vault_9bea2f85-2307-4300-a237-c6b804970f1d",
+      "deviceId": "device_4be6ee03-8773-4d41-9b37-49b9830cafa3",
+      "deviceName": "This browser",
+      "tokenHash": "q_zydb5QKT6VtBAKSaQ8eqcSH-kpQ_gGQwJxAAzmh54",
+      "createdAt": "2026-03-24T18:12:39.715Z",
+      "lastSeenAt": "2026-03-24T18:12:57.770Z"
+    }
+  ],
+  "wrappedVaultKeys": [
+    {
+      "vaultId": "vault_c949aed0-420c-4ce3-a8bb-9307376c9e4d",
+      "wrappedKeys": {
+        "passphrase": {
+          "version": 1,
+          "kind": "passphrase",
+          "salt": "UdWmZ3s43dkK9fjkEX-AJg",
+          "iterations": 210000,
+          "blob": {
+            "version": 1,
+            "algorithm": "AES-GCM-256",
+            "nonce": "Ss2ja1CnfyMRlnfv",
+            "ciphertext": "Q20t7iF2Jjo5Hz56lsyVwyHqAjYZZEsWYOA1-udSRuLbRc3IAMc_8R6O-AKKAGo3"
+          }
+        },
+        "recovery": {
+          "version": 1,
+          "kind": "recovery",
+          "salt": "mqtLdltDioZuc4CSQ_ZpJA",
+          "iterations": 210000,
+          "blob": {
+            "version": 1,
+            "algorithm": "AES-GCM-256",
+            "nonce": "eAYmsmjov_bCfTT5",
+            "ciphertext": "SyUQSHND6NkJROcNQENZx4jX2INHIPrqyN7p4TsW1kMyzOu5seFv6KvMdur-E77Y"
+          }
+        }
+      },
+      "createdAt": "2026-03-24T18:09:41.256Z",
+      "updatedAt": "2026-03-24T18:09:41.256Z"
+    },
+    {
+      "vaultId": "vault_9bea2f85-2307-4300-a237-c6b804970f1d",
+      "wrappedKeys": {
+        "passphrase": {
+          "version": 1,
+          "kind": "passphrase",
+          "salt": "qR918Ew1WbI2lj8Fhf2nxQ",
+          "iterations": 210000,
+          "blob": {
+            "version": 1,
+            "algorithm": "AES-GCM-256",
+            "nonce": "efQk4Sk-1o9XDP_y",
+            "ciphertext": "3p24EFkPcohhHrh1s2lA4u0YiyzbPUuo6L2--H_Ym81Ie-8Z0_d7qcTAxmb1gemD"
+          }
+        },
+        "recovery": {
+          "version": 1,
+          "kind": "recovery",
+          "salt": "dSWgxbEr2Aj5TbVC8JDsTA",
+          "iterations": 210000,
+          "blob": {
+            "version": 1,
+            "algorithm": "AES-GCM-256",
+            "nonce": "RCK_BLy9zDch_UXo",
+            "ciphertext": "bwggdhg7GJ-tSHIz8Mg9b4e32az-n1tYSR-umjf398gzfKstT-VaFr-tHSB8BJ8F"
+          }
+        }
+      },
+      "createdAt": "2026-03-24T18:10:04.463Z",
+      "updatedAt": "2026-03-24T18:10:04.463Z"
+    }
+  ],
+  "files": [
+    {
+      "vaultId": "vault_9bea2f85-2307-4300-a237-c6b804970f1d",
+      "fileId": "IYJYWmyiKxMfsJQcllijn_1IoYokndV392gRCL329gs",
+      "revision": 1,
+      "syncHash": "eKR1uvKqFmjLpWh5XdrQ8UcUBxrm0m9BJ0f_Y1g4mcA",
+      "size": 466,
+      "isDeleted": false,
+      "ciphertext": "xeFUby7akOKqHi6iYPIJxQ4ZQNEgkiEGzxbWrfJh9gCmol2jdNGC2fxVvkVW5wM4RAaa-_NfZ3UBtein5mMmUMOpCuVtiLjFdqGecCvnxbE1MCOMh64LlMUAM8HQrLosXJry53puX-oORW4CxlSbOobA6yw8sbmrvYVQjchYS-S1M6m-8j3wXE92R5kR9M8VT-dxLxTRj46aHXsuE1gPyB-wwP1O4P67L7kr7C-KUBZLgORmI9IBSngq0ZBxh_bCOcmHOa59721yMpiA562V-D_a6m8s2jttrpei3bKbHftTT4XUJ_Qtsl4pXaRxFzN9v1dnrt85F5pyZIsSOIIAn8Zxe8DKsGN873SkAJynnIqVcZ_ySoKZkqtl6xHs0sEEzizZzcmv2_oniN8hnq_ybE614AoJ_9G4P5WPm-17gJiFUVMdO3xmDwXMn38Bo3v3Zmli-2c1VoY-_su4cHXjfwBeaStiSvE8BdqIiNikV6lF-VIghXGcPa70sMjqLGV1eH6S0vYn3eGdFKlejHG6rLgfOnujwk5kQ2ewNwIctC83tJfYKUQQH3xYuF75U8CU3rJ825ud0JfTvNc5sX7Ng4kqV7qLtLnHy3NOs7qmLIIBR2wpTQbxjl5vjWRVRtMaY9s",
+      "nonce": "6-oTcdFmxzHeWyJr",
+      "updatedByDevice": "device_51e002f5-f4cd-4d2c-a045-636dd9cdad00",
+      "updatedAt": "2026-03-24T18:10:04.481Z"
+    },
+    {
+      "vaultId": "vault_9bea2f85-2307-4300-a237-c6b804970f1d",
+      "fileId": "bUm-4PCkP2-n96H8LeV-bYef0Hz2r4B89x9dUS0MLA4",
+      "revision": 1,
+      "syncHash": "Oad5GltnZ97CZdCu9TmnHfNaQNvAWucSORsi02ei25g",
+      "size": 247,
+      "isDeleted": false,
+      "ciphertext": "gSlFyqhLkq2VVj0QV7E50gl2sTAJZc4xNr1hdoNYiSeOqm1R-xsMMMo-s_fwULWmPawDiCy9AZRokiSur0imPIAoCEtI40gsUVPI7SyvVLT3h7FQ6r6P5MtOqQVoXhgJ_Ge2OHY3PZC9epOYJfjLr6Alozy6xymNrULWwz-x0GKhbtlrjYaX6T-kX9rwUX6xpZ8ashXyYKm7fjGe1wLwvFs16oy7ds1HrwzdAsFwElpqqikLyjsi6Il1TyfUNFxv-xcE03I68YtMv7AlfJc9sJtuF4zsi7j02rRRNAgsxRLP2cfchpm_MZuP__p4WOAZUw4fdQEpdPhZpGf-ob_wns_k2It6ImA",
+      "nonce": "v8BmkTTQxeg9KS5K",
+      "updatedByDevice": "device_51e002f5-f4cd-4d2c-a045-636dd9cdad00",
+      "updatedAt": "2026-03-24T18:11:22.850Z"
+    }
+  ]
+}

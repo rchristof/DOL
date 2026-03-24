@@ -8,6 +8,7 @@
     "dev:mobile": "pnpm --filter @dol/mobile dev",
     "build": "pnpm --filter @dol/web build",
     "lint": "pnpm -r --if-present lint",
-    "typecheck": "pnpm -r --if-present typecheck"
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm --filter @dol/shared test && node --test --experimental-transform-types apps/web/lib/*.test.ts"
   }
 }

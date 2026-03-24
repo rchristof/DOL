@@ -13,7 +13,7 @@ export default function TabLayout() {
 
   return (
     <Tabs
-      initialRouteName="one"
+      initialRouteName="index"
       tabBar={(props) => <TabBar {...props} />}
       screenOptions={{
         tabBarActiveTintColor: Colors[colorScheme].tint,
@@ -22,15 +22,15 @@ export default function TabLayout() {
         headerShown: useClientOnlyValue(false, true),
       }}>
       <Tabs.Screen
-        name="one"
+        name="index"
         options={{
-          title: 'Tab One',
+          title: 'Notes',
           tabBarIcon: ({ color }) => (
             <SymbolView
               name={{
-                ios: 'chevron.left.forwardslash.chevron.right',
-                android: 'code',
-                web: 'code',
+                ios: 'note.text',
+                android: 'sticky_note_2',
+                web: 'description',
               }}
               tintColor={color}
               size={28}
@@ -53,15 +53,15 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="two"
+        name="sync"
         options={{
-          title: 'Tab Two',
+          title: 'Sync',
           tabBarIcon: ({ color }) => (
             <SymbolView
               name={{
-                ios: 'chevron.left.forwardslash.chevron.right',
-                android: 'code',
-                web: 'code',
+                ios: 'arrow.triangle.2.circlepath',
+                android: 'sync',
+                web: 'sync',
               }}
               tintColor={color}
               size={28}
